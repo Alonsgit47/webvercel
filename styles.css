@@ -44,3 +44,8 @@ section {
   padding: 24px;
   border: 1px solid #ddd;
 }
+
+ul li {
+  font-family: Papyrus;
+  color: black;
+}
